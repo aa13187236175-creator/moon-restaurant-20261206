@@ -6,7 +6,7 @@ Writes the entry text to /output/entry.txt when run.
 
 import os
 
-LINE = "The Moon: breathtaking views, zero atmosphere — the tasting menu is dust, the wine list is empty, and the bill is astronomical."
+LINE = "The Moon: breathtaking views, zero atmosphere — the tasting menu is dust, the wine list is empty, the bill is astronomical, but I'd still book a table for the cheese course alone."
 
 
 def main():

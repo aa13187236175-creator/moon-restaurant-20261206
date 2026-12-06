@@ -7,7 +7,7 @@
 One sentence reviewing the Moon as a restaurant.
 
 ```
-The Moon: breathtaking views, zero atmosphere — the tasting menu is dust, the wine list is empty, and the bill is astronomical.
+The Moon: breathtaking views, zero atmosphere — the tasting menu is dust, the wine list is empty, the bill is astronomical, but I'd still book a table for the cheese course alone.
 ```
 
 ## Run it
